@@ -4,6 +4,8 @@
 >
 > **🔴 Em produção: [dadoscrimesp.com.br](https://dadoscrimesp.com.br)**
 
+<img width="2245" height="1053" alt="image" src="https://github.com/user-attachments/assets/8598bf06-fe8a-4f70-bb19-e77a3a95182b" />
+
 ## Os dados
 
 - Fonte oficial: API da **SSP-SP** (Portal da Segurança Pública)
